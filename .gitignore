@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Dataset (downloaded by the loader; not redistributed)
+data/
+*.zip
+
+# Kaggle: generated copy of src/ for upload, and raw kernel downloads (results/ holds the outputs)
+kaggle/code/*.py
+kaggle/output*/
+
+# Secrets
+.env
+kaggle.json
+access_token

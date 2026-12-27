@@ -1,0 +1,14 @@
+{
+  "id": "vishwasivaprakasam/elliptic-repro-run",
+  "title": "elliptic-repro-run",
+  "code_file": "run_experiments.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["vishwasivaprakasam/elliptic-repro-code"],
+  "competition_sources": [],
+  "kernel_sources": []
+}
